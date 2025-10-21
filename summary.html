@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Order Summary</title>
+<link rel="stylesheet" href="subcategorys.css">
+<style>
+body { font-family: Arial; padding: 20px; background: #f5f5f5; }
+.container { max-width: 700px; margin: auto; background: #fff; padding: 20px; border-radius: 10px; }
+h2 { text-align: center; }
+.order-card { border: 1px solid #ccc; padding: 15px; margin: 15px 0; border-radius: 8px; position: relative; }
+.order-card img { width: 100px; height: 100px; object-fit: cover; border-radius: 10px; float: left; margin-right: 15px; }
+.clearfix { clear: both; }
+.back-btn { display: block; margin-top: 20px; padding: 10px; background: rgb(68,68,209); color: #fff; border: none; border-radius: 8px; text-decoration: none; text-align: center; }
+.cancel-btn { position: absolute; top: 10px; right: 10px; padding: 5px 10px; background: red; color: #fff; border: none; border-radius: 5px; cursor: pointer; }
+</style>
+</head>
+<body>
+<div class="container">
+<h2>All Orders</h2>
+<div id="orderList"></div>
+<a href="index.html" class="back-btn">Back to Shop</a>
+</div>
+
+<script>
+let allOrders = JSON.parse(localStorage.getItem("allOrders")) || [];
+const orderList = document.getElementById("orderList");
+
+function renderOrders() {
+  orderList.innerHTML = "";
+  if(allOrders.length === 0){
+    orderList.innerHTML = "<p>No orders yet.</p>";
+  } else {
+    allOrders.forEach((order, index) => {
+      const div = document.createElement("div");
+      div.classList.add("order-card");
+      div.innerHTML = `
+        <img src="${order.product.image}" alt="${order.product.name}">
+        <p><strong>Product:</strong> ${order.product.name}</p>
+        <p><strong>Price:</strong> ${order.product.priceText}</p>
+        <p><strong>Quantity:</strong> ${order.quantity}</p>
+        <p><strong>Total:</strong> ₹${order.totalPrice.toLocaleString("en-IN")}</p>
+        <p><strong>Customer:</strong> ${order.customerName}</p>
+        <p><strong>Contact:</strong> ${order.customerContact}</p>
+        <p><strong>Address:</strong> ${order.customerAddress}</p>
+        <p><strong>Order Date:</strong> ${order.date}</p>
+        <button class="cancel-btn">Cancel Order</button>
+        <div class="clearfix"></div>
+      `;
+      const cancelBtn = div.querySelector(".cancel-btn");
+      cancelBtn.addEventListener("click", () => cancelOrder(index));
+      orderList.appendChild(div);
+    });
+  }
+}
+
+function cancelOrder(index) {
+  if(confirm("Are you sure you want to cancel this order?")) {
+    allOrders.splice(index, 1);
+    localStorage.setItem("allOrders", JSON.stringify(allOrders));
+    renderOrders();
+  }
+}
+
+// Initial render
+renderOrders();
+</script>
+</body>
+</html>
+
+

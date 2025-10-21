@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Order Detail</title>
+<style>
+  body { font-family: Arial; padding: 20px; background: #f5f5f5; }
+  .container { max-width: 500px; margin: auto; background: #fff; padding: 20px; border-radius: 10px; }
+  .container img { width: 150px; height: 150px; object-fit: cover; border-radius: 10px; }
+  h2 { text-align: center; }
+  input, textarea, select { width: 100%; margin: 10px 0; padding: 8px; }
+  button { width: 100%; padding: 12px; background: rgb(68,68,209); color: #fff; border: none; border-radius: 8px; cursor: pointer; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h2>Order Detail</h2>
+  <div>
+    <img id="prodImage" src="" alt="Product">
+    <p id="prodName"></p>
+    <p id="prodPrice"></p>
+  </div>
+  <form id="orderForm">
+    <input type="text" id="customerName" placeholder="Full Name" required>
+    <input type="text" id="customerAddress" placeholder="Address" required>
+    <input type="text" id="customerContact" placeholder="Contact Number" required>
+    <input type="number" id="quantity" placeholder="Quantity" value="1" min="1" required>
+    <button type="submit">Place Your Order</button>
+  </form>
+</div>
+
+<script src="details.js">
+</script>
+</body>
+</html>

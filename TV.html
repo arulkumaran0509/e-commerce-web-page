@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tv Site</title>
+  <link rel="stylesheet" href="subcategorys.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <h1>Ak Gadgets & Accessories</h1>
+    <div class="search-bar">
+          <input type="text" id="searchInput" placeholder="Search products...">
+           <button onclick="searchProducts()">Search</button>
+          </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#products">Electronics</a></li>
+        <li><a href="summary.html">Clothing</a></li>
+       <li><a href="#" onclick="toggleCart()">🛒 Cart (<span id="cartCount">0</span>)</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+
+  <!-- Product Grid -->
+  <section class="products">
+    <h2>Smart Tv product</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="image/sony tv.jpg" alt="samsung" width="200">
+        <h3>Sony</h3>
+        <p>₹85,000</p>
+        <div class="btn-group">
+        <button class="btn btn-cart">Add to Cart</button>
+        <button class="btn btn-buy">Buy Now</button>
+</div>
+      </div>
+      
+      <div class="product-card">
+        <img src="image/samsung tv.jpg" alt="Product 2" width="200">
+        <h3>Samsung</h3>
+        <p>₹1,00,000</p>
+        <div class="btn-group">
+        <button class="btn btn-cart">Add to Cart</button>
+        <button class="btn btn-buy">Buy Now</button>
+</div>
+      </div>
+
+      <div class="product-card">
+        <img src="image/MI tv.jpg" alt="Product 2" width="200">
+        <h3>MI</h3>
+        <p>₹35,000</p>
+        <div class="btn-group">
+        <button class="btn btn-cart">Add to Cart</button>
+        <button class="btn btn-buy">Buy Now</button>
+</div> 
+      </div> 
+      <div class="product-card">
+        <img src="image/LG.jpg" alt="Product 2" width="200">
+        <h3>LG</h3>
+        <p>₹50,000</p>
+        <div class="btn-group">
+        <button class="btn btn-cart">Add to Cart</button>
+        <button class="btn btn-buy">Buy Now</button></div>
+      </div>
+    </div>
+
+</section>
+
+<!-- 🛒 Cart Sidebar -->
+<div id="cartSidebar" class="cart-sidebar">
+  <div class="cart-header">
+    <h2>Your Cart</h2>
+    <button id="closeCartBtn">&times;</button>
+  </div>
+  <div id="cartItems"></div>
+  <h3 id="cartTotal">Total: ₹0</h3>
+  <button id="buyNowBtn" class="buy-now-btn">Buy Now</button>
+</div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 MyShop. All rights reserved.</p>
+  </footer>
+<script src="main.js"></script>
+
+
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>

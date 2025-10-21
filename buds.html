@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ear buds Site</title>
+  <link rel="stylesheet" href="subcategorys.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <h1>Ak Gadgets & Accessories</h1>
+    <div class="search-bar">
+          <input type="text" id="searchInput" placeholder="Search products...">
+           <button onclick="searchProducts()">Search</button>
+          </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#products">Electronics</a></li>
+        <li><a href="summary.html">order</a></li>
+        <li><a href="#" onclick="toggleCart()">🛒 Cart (<span id="cartCount">0</span>)</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+
+  <!-- Product Grid -->
+  <section class="products">
+    <h2>Ear Buds Products</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="image/boult buds.jpg" alt="samsung" width="200">
+        <h3>boult buds</h3>
+        <p>₹999</p>
+        <div class="btn-group">
+        <button class="btn btn-cart">Add to Cart</button>
+        <button class="btn btn-buy">Buy Now</button>
+</div>
+      </div>
+      
+      <div class="product-card">
+        <img src="image/samsung buds.jpg" alt="Product 2" width="200">
+        <h3>Samsung buds</h3>
+        <p>₹9,999</p>
+       <div class="btn-group">
+        <button class="btn btn-cart">Add to Cart</button>
+        <button class="btn btn-buy">Buy Now</button>
+</div>
+      </div>
+
+      <div class="product-card">
+        <img src="image/realme buds.webp" alt="Product 2" width="200">
+        <h3>realme buds</h3>
+        <p>₹1,999</p>
+       <div class="btn-group">
+        <button class="btn btn-cart">Add to Cart</button>
+        <button class="btn btn-buy">Buy Now</button>
+</div>
+      </div> 
+      <div class="product-card">
+        <img src="image/noise buds.jpg" alt="Product 2" width="200">
+        <h3>noise</h3>
+        <p>₹4,999</p>
+       <div class="btn-group">
+        <button class="btn btn-cart">Add to Cart</button>
+        <button class="btn btn-buy">Buy Now</button>
+</div>
+      </div>
+    
+       <div class="product-card">
+        <img src="image/noise.jpg" alt="Product 2" width="200">
+        <h4>Nothing</h4>
+        <p>₹5,999</p>
+        <div class="btn-group">
+        <button class="btn btn-cart">Add to Cart</button>
+        <button class="btn btn-buy">Buy Now</button>
+</div>
+       </div>
+  
+       <div class="product-card">
+        <img src="image/oneplus-buds.jpg" alt="Product 2" width="200">
+        <h4>OnePlus</h4>
+        <p>₹2,499</p>
+       <div class="btn-group">
+        <button class="btn btn-cart">Add to Cart</button>
+        <button class="btn btn-buy">Buy Now</button>
+</div>
+        </div>
+
+        <div class="product-card">
+        <img src="image/Mi-buds.jpg" alt="Product 2" width="200">
+        <h4>Redmi</h4>
+        <p>₹10,000</p>
+        <div class="btn-group">
+        <button class="btn btn-cart">Add to Cart</button>
+        <button class="btn btn-buy">Buy Now</button>
+</div>
+        </div>
+
+        <div class="product-card">
+        <img src="image/wings buds.jpg" alt="Product 2" width="200">
+        <h4>wings</h4>
+        <p>₹7,000</p>
+       <div class="btn-group">
+        <button class="btn btn-cart">Add to Cart</button>
+        <button class="btn btn-buy">Buy Now</button>
+        </div>
+        </div>
+  </div>
+  <!-- 🛒 Cart Sidebar -->
+<div id="cartSidebar" class="cart-sidebar">
+  <div class="cart-header">
+    <h2>Your Cart</h2>
+    <button id="closeCartBtn">&times;</button>
+  </div>
+  <div id="cartItems"></div>
+  <h3 id="cartTotal">Total: ₹0</h3>
+  <button id="buyNowBtn" class="buy-now-btn">Buy Now</button>
+</div>
+  
+</section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 MyShop. All rights reserved.</p>
+  </footer>
+
+<script src="main.js"></script>
+
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>
